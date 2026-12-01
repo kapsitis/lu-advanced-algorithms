@@ -719,3 +719,27 @@ FM indekss,FM-index,name,"Ferragina–Manzini (2000)"
 meklēšana atpakaļgaitā,backward search,standard,FM-index
 saspiests indekss,compressed index,standard,
 garākais iepriekšējais faktors,longest previous factor (LPF),course,LZ77 with a suffix array
+svērtais līmeņa priekšteča vaicājums,weighted level ancestor query,standard,Suffix trees: highest ancestor with letter depth >= d
+lēkšanas rādītāji,jump pointers,course,Level ancestor queries; no established Latvian term
+kāpņu dekompozīcija,ladder decomposition,course,Level ancestor queries; no established Latvian term
+intervāla minimuma vaicājums,range minimum query (RMQ),standard,Document retrieval; LCP of two suffixes
+LCP masīvs,LCP array,standard,LCP[r] = lcp of the suffixes in rows r-1 and r of the suffix array
+avots (LZ77 sakritības),source (of an LZ77 match),course,"src[i]: earlier position where the longest previous factor starts"
+prefiksu dubultošana,prefix doubling,standard,Suffix array construction (Manber–Myers)
+inversais sufiksu masīvs,inverse suffix array (rank array),standard,"rank[SA[r]] = r; used by Kasai's LCP algorithm"
+labējā mala (koka),rightmost path (of a tree),course,Stack-based suffix tree construction from SA and LCP
+retā tabula,sparse table,course,RMQ data structure; no established Latvian term
+Eilera apgaita,Euler tour,course,"LCA via RMQ; ""apgaita"" chosen to avoid confusion with Euler cycle (Eilera cikls)"
+Kasai algoritms,Kasai's algorithm,name,"T. Kasai et al. (2001), linear-time LCP array"
+parādījums (parauga),occurrence (of a pattern),standard,"String searching; e.g. ""parādās 2 reizes"" = ""occurs 2 times"""
+nokrist (no traja),fall off (the trie),course,The pattern cannot be read further in the trie; quoted in both languages
+mezgls / lapa / iekšējs mezgls (koka),node / leaf / internal node (of a tree),standard,
+priekšapstrāde,preprocessing,standard,
+garākais atkārtotais apakšstrings; garākais atkārtojums,longest repeated substring; longest repeat,standard,
+rangs (sufiksu masīvā),rank (in the suffix array),standard,"Prefix doubling, Kasai; inverse of SA"
+rinda (sufiksu masīva),row (of the suffix array),course,Index r of a sorted suffix; matches the rows of the BWT matrix
+skaitīšanas šķirošana,counting sort,standard,"""radix sort"" is left in English in the Latvian text"
+kontrolpunkts (FM indeksā),checkpoint (in the FM-index),course,Stored Occ values every b positions
+lasījumu salīdzināšanas programma,read aligner,standard,"Bioinformatics (Bowtie, BWA)"
+svara līdzsvarots binārās meklēšanas koks,weight-balanced binary search tree,standard,
+sufiksa pārbaude / apakšstringa pārbaude,suffix check / substring check,course,Suffix trie applications
